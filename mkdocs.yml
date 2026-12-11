@@ -2,8 +2,8 @@ site_name: Database từ A-Z
 site_description: >-
   Khóa học cơ sở dữ liệu tiếng Việt, từ con số 0 tới mức siêu nâng cao —
   giải thích để học sinh cấp 2 cũng hiểu được.
-site_url: https://hungnguyen010518.github.io/database-tu-a-z/
-repo_url: https://github.com/hungnguyen010518/database-tu-a-z
+site_url: https://hung18052001.github.io/database-tu-a-z/
+repo_url: https://github.com/hung18052001/database-tu-a-z
 repo_name: database-tu-a-z
 edit_uri: edit/main/docs/
 copyright: Nội dung theo giấy phép CC BY 4.0
@@ -78,7 +78,7 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/hungnguyen010518/database-tu-a-z
+      link: https://github.com/hung18052001/database-tu-a-z
 
 nav:
   - Trang chủ: index.md

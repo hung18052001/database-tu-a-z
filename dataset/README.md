@@ -1,8 +1,8 @@
 # Dataset `truong_hoc`
 
-Database mẫu dùng xuyên suốt khóa học [Database từ A-Z](https://hungnguyen010518.github.io/database-tu-a-z/).
+Database mẫu dùng xuyên suốt khóa học [Database từ A-Z](https://hung18052001.github.io/database-tu-a-z/).
 
-Giải thích chi tiết từng bảng và sơ đồ ER: xem trang [Database mẫu](https://hungnguyen010518.github.io/database-tu-a-z/dataset/).
+Giải thích chi tiết từng bảng và sơ đồ ER: xem trang [Database mẫu](https://hung18052001.github.io/database-tu-a-z/dataset/).
 
 ## Ba file
 

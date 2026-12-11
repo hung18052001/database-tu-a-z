@@ -376,12 +376,12 @@ Dấu nhắc phải đổi thành `truong_hoc=#`. Nếu vẫn là `postgres=#` t
 
 ### Bước 4 — Tải dataset
 
-Ba tệp dataset nằm trong [thư mục `dataset/` trên GitHub](https://github.com/hungnguyen010518/database-tu-a-z/tree/main/dataset). Xem trang [Database mẫu](../dataset.md) để biết mỗi tệp chứa gì.
+Ba tệp dataset nằm trong [thư mục `dataset/` trên GitHub](https://github.com/hung18052001/database-tu-a-z/tree/main/dataset). Xem trang [Database mẫu](../dataset.md) để biết mỗi tệp chứa gì.
 
 Cách gọn nhất là tải cả kho về:
 
 ```bash
-git clone https://github.com/hungnguyen010518/database-tu-a-z.git
+git clone https://github.com/hung18052001/database-tu-a-z.git
 cd database-tu-a-z
 ```
 

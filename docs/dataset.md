@@ -15,7 +15,7 @@ Toàn bộ 51 bài học đều dùng chung **một** cơ sở dữ liệu duy n
 | `dataset/02-chuan-hoa.sql` | **Bài 5 trở đi** | Lược đồ 10 bảng đã chuẩn hoá + dữ liệu mẫu. Đây là bản chính. |
 | `dataset/03-du-lieu-lon.sql` | **Cấp 4–5** (Bài 33+) | Sinh 500.000 dòng điểm. Cần dữ liệu lớn thì index và `EXPLAIN` mới có ý nghĩa. |
 
-Tải về tại [thư mục `dataset/` trên GitHub](https://github.com/hungnguyen010518/database-tu-a-z/tree/main/dataset). Hướng dẫn cài đặt và nạp nằm ở **Bài 5**.
+Tải về tại [thư mục `dataset/` trên GitHub](https://github.com/hung18052001/database-tu-a-z/tree/main/dataset). Hướng dẫn cài đặt và nạp nằm ở **Bài 5**.
 
 ## Sơ đồ quan hệ thực thể
 
